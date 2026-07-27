@@ -9,6 +9,7 @@ export const DATA_FILES = {
   GALLERY: "gallery.json",
   CREATIONS: "creations.json",
   EXPERIENCES: "experiences.json",
+  ACTIVITIES: "activities.json",
 } as const;
 
 // Valid platform values for creations

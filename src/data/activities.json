@@ -1,0 +1,44 @@
+[
+  {
+    "id": "act-001",
+    "title": "Website Pribadi",
+    "image": "/activity/coding1.png",
+    "description": "Bangun sistem personal"
+  },
+  {
+    "id": "act-002",
+    "title": "Jadwal Kuliah",
+    "image": "/activity/coding2.png",
+    "description": "Bangun sistem jadwal kuliah terstruktur"
+  },
+  {
+    "id": "act-003",
+    "title": "Jasa Website",
+    "image": "/activity/coding3.png",
+    "description": "Buat website landing page Jasa Website"
+  },
+  {
+    "id": "act-004",
+    "title": "Website UMKM",
+    "image": "/activity/coding4.png",
+    "description": "Bangun sistem mengelola produk UMKM"
+  },
+  {
+    "id": "act-005",
+    "title": "Web Games Interaktif",
+    "image": "/activity/coding5.png",
+    "description": "Bangun sistem web games interaktif"
+  },
+  {
+    "id": "act-006",
+    "title": "Latihan Desain",
+    "image": "/activity/design1.png",
+    "description": "Belajar bikin poster di figma"
+  },
+  {
+    "id": "act-007",
+    "title": "Bikin  Poster",
+    "image": "/activity/design2.png",
+    "description": "Bikin poster design kemerdekaan"
+  }
+]
