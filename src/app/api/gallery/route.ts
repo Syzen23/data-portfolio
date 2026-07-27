@@ -4,9 +4,18 @@ import { DATA_FILES, ERROR_MESSAGES } from "@/lib/constants";
 import type { GalleryItem } from "@/types";
 
 /**
- * GET /api/gallery
- *
- * Returns all gallery items sorted by createdAt descending (newest first).
+ * @swagger
+ * /api/gallery:
+ *   get:
+ *     summary: Mendapatkan daftar semua item galeri
+ *     description: Mengembalikan daftar semua item galeri portofolio, diurutkan berdasarkan tanggal pembuatan terbaru (newest first).
+ *     tags:
+ *       - Gallery
+ *     responses:
+ *       200:
+ *         description: Berhasil mendapatkan daftar item galeri
+ *       500:
+ *         description: Terjadi kesalahan pada server
  */
 export async function GET() {
   try {

@@ -4,9 +4,18 @@ import { DATA_FILES, ERROR_MESSAGES } from "@/lib/constants";
 import type { Certificate } from "@/types";
 
 /**
- * GET /api/certificates
- *
- * Returns all certificates sorted by createdAt descending (newest first).
+ * @swagger
+ * /api/certificates:
+ *   get:
+ *     summary: Mendapatkan daftar semua sertifikat
+ *     description: Mengembalikan daftar semua sertifikat portofolio, diurutkan berdasarkan tanggal pembuatan terbaru (newest first).
+ *     tags:
+ *       - Certificates
+ *     responses:
+ *       200:
+ *         description: Berhasil mendapatkan daftar sertifikat
+ *       500:
+ *         description: Terjadi kesalahan pada server
  */
 export async function GET() {
   try {

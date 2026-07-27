@@ -5,10 +5,27 @@ import { DATA_FILES, ERROR_MESSAGES } from "@/lib/constants";
 import type { Project } from "@/types";
 
 /**
- * GET /api/projects/[slug]
- *
- * Returns a single project by slug.
- * Returns full project details including screenshots and external links.
+ * @swagger
+ * /api/projects/{slug}:
+ *   get:
+ *     summary: Mendapatkan detail proyek spesifik
+ *     description: Mengembalikan data detail dari satu proyek berdasarkan slug-nya. Termasuk daftar screenshot dan link eksternal.
+ *     tags:
+ *       - Projects
+ *     parameters:
+ *       - in: path
+ *         name: slug
+ *         required: true
+ *         schema:
+ *           type: string
+ *         description: Slug unik dari proyek (contoh v1-pos-system)
+ *     responses:
+ *       200:
+ *         description: Berhasil mendapatkan detail proyek
+ *       404:
+ *         description: Proyek tidak ditemukan
+ *       500:
+ *         description: Terjadi kesalahan pada server
  */
 export async function GET(
   _request: NextRequest,

@@ -5,12 +5,28 @@ import { DATA_FILES, ERROR_MESSAGES, VALID_PLATFORMS } from "@/lib/constants";
 import type { Creation } from "@/types";
 
 /**
- * GET /api/creations
- * GET /api/creations?platform=tiktok
- * GET /api/creations?platform=instagram
- *
- * Returns creations, optionally filtered by platform.
- * Sorted by createdAt descending (newest first).
+ * @swagger
+ * /api/creations:
+ *   get:
+ *     summary: Mendapatkan daftar semua karya (creations)
+ *     description: Mengembalikan daftar karya portofolio (seperti konten TikTok atau Instagram), diurutkan berdasarkan tanggal terbaru. Hasil pencarian bisa difilter berdasarkan platform.
+ *     tags:
+ *       - Creations
+ *     parameters:
+ *       - in: query
+ *         name: platform
+ *         schema:
+ *           type: string
+ *           enum: [tiktok, instagram]
+ *         required: false
+ *         description: Filter karya berdasarkan platform tertentu (opsional)
+ *     responses:
+ *       200:
+ *         description: Berhasil mendapatkan daftar karya
+ *       400:
+ *         description: Parameter platform tidak valid
+ *       500:
+ *         description: Terjadi kesalahan pada server
  */
 export async function GET(request: NextRequest) {
   try {

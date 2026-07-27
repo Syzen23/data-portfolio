@@ -97,7 +97,7 @@
     "description": "Aplikasi Point of Sale (POS) untuk warung sembako dengan fitur transaksi produk, keranjang belanja, manajemen stok barang, riwayat penjualan, laporan, dan pengaturan. Mendukung kategori Rokok, Minyak Goreng, Roti & Kue, Kerupuk & Snack, Es Krim, dan Air Minum.",
     "image": "/projects/p7.png",
     "tech": ["Laravel", "MySQL", "PHP", "Tailwind CSS", "AlpineJS"],
-    "category": "kreasi",
+    "category": "company_profile",
     "priority": 7,
     "visibility": "public",
     "screenshots": ["/projects/p7.png"],

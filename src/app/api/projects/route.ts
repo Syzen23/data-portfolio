@@ -4,10 +4,18 @@ import { DATA_FILES, ERROR_MESSAGES } from "@/lib/constants";
 import type { Project } from "@/types";
 
 /**
- * GET /api/projects
- *
- * Returns all projects sorted by priority ascending.
- * Featured projects (lower priority number) appear first.
+ * @swagger
+ * /api/projects:
+ *   get:
+ *     summary: Mendapatkan daftar semua proyek
+ *     description: Mengembalikan daftar semua proyek portofolio, diurutkan berdasarkan prioritas (featured project tampil pertama).
+ *     tags:
+ *       - Projects
+ *     responses:
+ *       200:
+ *         description: Berhasil mendapatkan daftar proyek
+ *       500:
+ *         description: Terjadi kesalahan pada server
  */
 export async function GET() {
   try {

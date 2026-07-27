@@ -5,9 +5,27 @@ import { DATA_FILES, ERROR_MESSAGES } from "@/lib/constants";
 import type { Certificate } from "@/types";
 
 /**
- * GET /api/certificates/[slug]
- *
- * Returns a single certificate by slug.
+ * @swagger
+ * /api/certificates/{slug}:
+ *   get:
+ *     summary: Mendapatkan detail sertifikat spesifik
+ *     description: Mengembalikan data detail dari satu sertifikat berdasarkan slug-nya.
+ *     tags:
+ *       - Certificates
+ *     parameters:
+ *       - in: path
+ *         name: slug
+ *         required: true
+ *         schema:
+ *           type: string
+ *         description: Slug unik dari sertifikat (contoh aws-cloud-practitioner)
+ *     responses:
+ *       200:
+ *         description: Berhasil mendapatkan detail sertifikat
+ *       404:
+ *         description: Sertifikat tidak ditemukan
+ *       500:
+ *         description: Terjadi kesalahan pada server
  */
 export async function GET(
   _request: NextRequest,

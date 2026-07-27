@@ -1,0 +1,53 @@
+[
+  {
+    "id": "exp-univ",
+    "slug": "kegiatan-expo-innovation",
+    "title": "Kegiatan Expo Innovation (Smart-Village)",
+    "year": 2026,
+    "type": "organisasi",
+    "logo": "/experience/icon/univ.jpg",
+    "images": [
+      "/experience/banner/expo1.jpeg",
+      "/experience/banner/expo2.jpeg",
+      "/experience/banner/umkm.jpeg"
+    ],
+    "description": "Aktif mengikuti berbagai pameran teknologi di kampus (expo) serta berkontribusi dalam pembuatan website untuk UMKM."
+  },
+  {
+    "id": "exp-protek",
+    "slug": "protek-kadiv-web",
+    "title": "Protek sebagai KADIV (WEB)",
+    "year": 2026,
+    "type": "organisasi",
+    "logo": "/experience/icon/protek.jpeg",
+    "images": [
+      "/experience/banner/organization1.jpeg",
+      "/experience/banner/organization2.jpeg"
+    ],
+    "description": "Sebagai kepala Divisi Web, Saya ditugaskan untuk melatih anggota supaya paham dengan coding dan mengajak mereka untuk mengikuti program yang diadakan oleh kampus maupun oleh luar kampus."
+  },
+  {
+    "id": "exp-vibe",
+    "slug": "juara-vibe-coding",
+    "title": "Juara Vibe Coding",
+    "year": 2026,
+    "type": "program",
+    "logo": "/experience/icon/juaravibecoding.jpg",
+    "images": [
+      "/experience/banner/juaravibecoding.png"
+    ],
+    "description": "Juara Vibe Coding adalah program yang diadakan oleh Google yang dimana peserta harus membuat sebuah project berinnovasi."
+  },
+  {
+    "id": "exp-dbs",
+    "slug": "dbs-foundation-2-beasiswa",
+    "title": "DBS Foundation 2.0 Beasiswa",
+    "year": 2026,
+    "type": "program",
+    "logo": "/experience/icon/DBS.jpg",
+    "images": [
+      "/experience/banner/dbs.png"
+    ],
+    "description": "Lolos mengikuti program beasiswa DBS Foundation 2.0 batch 2, yang dimana saya mendapatkan pelatihan berupa modul Fullstack Web Developer."
+  }
+]
