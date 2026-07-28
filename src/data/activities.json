@@ -1,44 +1,44 @@
 [
   {
     "id": "act-001",
-    "title": "Website Pribadi",
+    "title": "Personal Website",
     "image": "/activity/coding1.png",
-    "description": "Bangun sistem personal"
+    "description": "Built a personal portfolio system"
   },
   {
     "id": "act-002",
-    "title": "Jadwal Kuliah",
+    "title": "Class Schedule",
     "image": "/activity/coding2.png",
-    "description": "Bangun sistem jadwal kuliah terstruktur"
+    "description": "Developed a structured university schedule system"
   },
   {
     "id": "act-003",
-    "title": "Jasa Website",
+    "title": "Web Agency",
     "image": "/activity/coding3.png",
-    "description": "Buat website landing page Jasa Website"
+    "description": "Created a landing page for web development services"
   },
   {
     "id": "act-004",
-    "title": "Website UMKM",
+    "title": "MSME Website",
     "image": "/activity/coding4.png",
-    "description": "Bangun sistem mengelola produk UMKM"
+    "description": "Built a product management system for MSMEs"
   },
   {
     "id": "act-005",
-    "title": "Web Games Interaktif",
+    "title": "Interactive Web Games",
     "image": "/activity/coding5.png",
-    "description": "Bangun sistem web games interaktif"
+    "description": "Developed interactive web-based games"
   },
   {
     "id": "act-006",
-    "title": "Latihan Desain",
+    "title": "Design Practice",
     "image": "/activity/design1.png",
-    "description": "Belajar bikin poster di figma"
+    "description": "Learning poster design using Figma"
   },
   {
     "id": "act-007",
-    "title": "Bikin  Poster",
+    "title": "Poster Design",
     "image": "/activity/design2.png",
-    "description": "Bikin poster design kemerdekaan"
+    "description": "Created Independence Day poster designs"
   }
 ]
