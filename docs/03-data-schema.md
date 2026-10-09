@@ -175,47 +175,6 @@ Structure:
 
 ---
 
-# Gallery Schema
-
-Purpose:
-
-Store journey documentation.
-
-File:
-
-```txt
-src/data/gallery.json
-```
-
-Structure:
-
-```json
-{
-  "id": "gallery-001",
-
-  "image": "/gallery/gallery-001.png",
-
-  "caption": "Participated in campus technology exhibition.",
-
-  "createdAt": "2026-06-17",
-  "updatedAt": "2026-06-17"
-}
-```
-
----
-
-# Gallery Field Explanation
-
-| Field     | Purpose                   |
-| --------- | ------------------------- |
-| id        | Unique identifier         |
-| image     | Gallery image             |
-| caption   | Small context description |
-| createdAt | Creation date             |
-| updatedAt | Last update               |
-
----
-
 # Experience Schema
 
 Purpose:

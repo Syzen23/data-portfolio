@@ -167,9 +167,9 @@
   {
     "id": "certificate-016",
     "slug": "machine-learning",
-    "title": "Machine Learning",
+    "title": "Machine Learning Dasar",
     "issuer": "Dicoding",
-    "description": "Certificate of Completion from Dicoding Academy for the Machine Learning course.",
+    "description": "Certificate of Completion from Dicoding Academy for the Machine Learning Dasar course.",
     "image": "/certificates/dicoding/c_machineLearning.pdf",
     "credentialUrl": "",
     "createdAt": "2026-06-17",

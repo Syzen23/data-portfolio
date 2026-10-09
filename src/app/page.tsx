@@ -22,8 +22,18 @@ export default function Home() {
     },
     {
       method: "GET",
-      path: "/api/gallery",
-      description: "Returns all gallery items",
+      path: "/api/experiences",
+      description: "Returns all experiences",
+    },
+    {
+      method: "GET",
+      path: "/api/experiences/[slug]",
+      description: "Returns a single experience by slug",
+    },
+    {
+      method: "GET",
+      path: "/api/activities",
+      description: "Returns all activities",
     },
   ];
 

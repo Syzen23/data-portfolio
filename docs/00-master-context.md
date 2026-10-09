@@ -148,9 +148,8 @@ The backend manages the following content domains.
 
 1. Projects
 2. Certificates
-3. Gallery
-4. Experiences
-5. Activities
+3. Experiences
+4. Activities
 
 Experiences and Activities currently have no content yet (empty). Their structure and API endpoints are already prepared for future content.
 
@@ -206,27 +205,6 @@ Routing:
 
 ---
 
-# Gallery
-
-Gallery represents personal journey documentation.
-
-Examples:
-
-- Campus Activities
-- Competitions
-- Workshops
-- Events
-- Community Activities
-
-Gallery intentionally remains simple.
-
-Each item contains:
-
-- Image
-- Caption
-
----
-
 # Experiences
 
 Experiences represent organizational, program, and work history.
@@ -271,7 +249,6 @@ Structure:
 public/
 ├── projects/
 ├── certificates/
-├── gallery/
 ├── experience/
 └── activity/
 
@@ -294,8 +271,6 @@ Examples:
 
 /api/certificates
 /api/certificates/[slug]
-
-/api/gallery
 
 /api/experiences
 /api/experiences/[slug]

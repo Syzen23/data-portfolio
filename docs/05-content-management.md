@@ -41,7 +41,6 @@ The system manages the following content types:
 ```txt
 Projects
 Certificates
-Gallery
 Experiences
 Activities
 ```
@@ -193,68 +192,6 @@ The certificate becomes available through:
 ```txt id="6pl40l"
 /api/certificates
 /api/certificates/dicoding-backend
-```
-
----
-
-# Managing Gallery
-
-Location:
-
-```txt id="5umz8r"
-src/data/gallery.json
-```
-
-Assets:
-
-```txt id="nq48dz"
-public/gallery/
-```
-
----
-
-## Adding Gallery Content
-
-Step 1
-
-Upload image.
-
-Example:
-
-```txt id="8f60y4"
-gallery-010.png
-```
-
----
-
-Step 2
-
-Add object into:
-
-```txt id="wriz8w"
-gallery.json
-```
-
-Example:
-
-```json id="quz3j0"
-{
-  "id": "gallery-010",
-  "image": "/gallery/gallery-010.png",
-  "caption": "Participated in national coding competition."
-}
-```
-
----
-
-Step 3
-
-Commit and deploy.
-
-The gallery item becomes available through:
-
-```txt id="9qvuxc"
-/api/gallery
 ```
 
 ---
@@ -423,8 +360,6 @@ Examples:
 feat(projects): add inventory system
 
 feat(certificates): add dicoding backend certificate
-
-feat(gallery): add coding competition photo
 
 feat(experiences): add new experience entry
 

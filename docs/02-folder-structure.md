@@ -36,7 +36,6 @@ public/
 
 ├── projects/
 ├── certificates/
-├── gallery/
 ├── experience/
 └── activity/
 ```
@@ -94,23 +93,6 @@ Purpose:
 
 - Consistent asset organization
 - Supports certificate detail pages
-
----
-
-# Gallery Asset Structure
-
-```txt
-public/gallery/
-
-├── gallery-001.png
-├── gallery-002.png
-├── gallery-003.png
-```
-
-Purpose:
-
-- Simple journey documentation
-- Lightweight structure
 
 ---
 
@@ -196,9 +178,6 @@ src/app/api/
 │   └── [slug]/
 │       └── route.ts
 │
-├── gallery/
-│   └── route.ts
-│
 ├── experiences/
 │   ├── route.ts
 │   └── [slug]/
@@ -223,7 +202,6 @@ src/data/
 
 ├── projects.json
 ├── certificates.json
-├── gallery.json
 ├── experiences.json
 └── activities.json
 ```
@@ -243,7 +221,6 @@ src/types/
 
 ├── project.ts
 ├── certificate.ts
-├── gallery.ts
 ├── experience.ts
 └── activity.ts
 ```

@@ -6,7 +6,6 @@
 export const DATA_FILES = {
   PROJECTS: "projects.json",
   CERTIFICATES: "certificates.json",
-  GALLERY: "gallery.json",
   EXPERIENCES: "experiences.json",
   ACTIVITIES: "activities.json",
 } as const;

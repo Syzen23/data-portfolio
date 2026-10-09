@@ -119,7 +119,6 @@ Create:
 ```txt id="w5f4ns"
 public/projects
 public/certificates
-public/gallery
 public/experience
 public/activity
 ```
@@ -167,7 +166,6 @@ Create:
 ```txt id="ewmhh3"
 projects.json
 certificates.json
-gallery.json
 experiences.json
 activities.json
 ```
@@ -211,7 +209,6 @@ Create:
 ```txt id="2wgvkh"
 project.ts
 certificate.ts
-gallery.ts
 experience.ts
 activity.ts
 ```
@@ -360,41 +357,7 @@ Certificates API completed
 
 ---
 
-# Phase 8 — Gallery API
-
-## Goal
-
-Expose gallery data.
-
----
-
-## Tasks
-
-Create:
-
-```txt id="5uz4bx"
-/api/gallery
-```
-
----
-
-Features:
-
-```txt id="j4fbxn"
-List all gallery items
-```
-
----
-
-## Deliverables
-
-```txt id="6j9slr"
-Gallery API completed
-```
-
----
-
-# Phase 9 — Experiences & Activities API
+# Phase 8 — Experiences & Activities API
 
 ## Goal
 
@@ -442,7 +405,7 @@ Experiences & Activities API ready
 
 ---
 
-# Phase 10 — Validation & Testing
+# Phase 9 — Validation & Testing
 
 ## Goal
 
@@ -462,8 +425,6 @@ Test:
 /api/certificates
 
 /api/certificates/[slug]
-
-/api/gallery
 
 /api/experiences
 
@@ -494,7 +455,7 @@ Stable API layer
 
 ---
 
-# Phase 11 — Deployment
+# Phase 10 — Deployment
 
 ## Goal
 
@@ -532,7 +493,7 @@ Production deployment completed
 
 ---
 
-# Phase 12 — Frontend Integration
+# Phase 11 — Frontend Integration
 
 ## Goal
 
@@ -551,8 +512,6 @@ Use:
 
 /api/certificates
 
-/api/gallery
-
 /api/experiences
 
 /api/experiences/[slug]
@@ -568,8 +527,6 @@ Verify:
 Projects render correctly
 
 Certificates render correctly
-
-Gallery render correctly
 
 Experiences render correctly
 

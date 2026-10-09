@@ -200,42 +200,6 @@ Certificate Detail Page
 
 ---
 
-# Gallery API
-
-Purpose:
-
-Provide personal journey documentation.
-
----
-
-## GET /api/gallery
-
-Description:
-
-Returns all gallery items.
-
-Response:
-
-```json
-{
-  "success": true,
-  "data": []
-}
-```
-
-Behavior:
-
-- Return newest items first
-
-Frontend Usage:
-
-```txt
-Gallery Section
-Journey Timeline
-```
-
----
-
 # Experiences API
 
 Purpose:
@@ -359,16 +323,6 @@ Certificates:
 newest first
 ```
 
----
-
-Gallery:
-
-```txt
-newest first
-```
-
----
-
 Experiences:
 
 ```txt
@@ -476,8 +430,6 @@ GET /api/projects/[slug]
 
 GET /api/certificates
 GET /api/certificates/[slug]
-
-GET /api/gallery
 
 GET /api/experiences
 GET /api/experiences/[slug]
