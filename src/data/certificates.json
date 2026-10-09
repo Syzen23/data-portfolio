@@ -5,7 +5,7 @@
     "title": "Data Structure",
     "issuer": "Universitas Teknokrat Indonesia",
     "description": "Certificate of Completion for Data Structure competency. Informatics Bachelor's Degree Program, Faculty of Engineering and Computer Science.",
-    "image": "/certificates/certificate1.png",
+    "image": "/certificates/kuliah/ck_dataStructure.webp",
     "credentialUrl": "",
     "createdAt": "2025-07-04",
     "updatedAt": "2026-06-17"
@@ -16,7 +16,7 @@
     "title": "English for Business II",
     "issuer": "Universitas Teknokrat Indonesia",
     "description": "Certificate of Completion for English for Business II competency. Informatics Bachelor's Degree Program, Faculty of Engineering and Computer Science.",
-    "image": "/certificates/certificate2.png",
+    "image": "/certificates/kuliah/ck_englishB.webp",
     "credentialUrl": "",
     "createdAt": "2025-07-04",
     "updatedAt": "2026-06-17"
@@ -27,7 +27,7 @@
     "title": "Basic Data Structure",
     "issuer": "Universitas Teknokrat Indonesia",
     "description": "Certificate of Competence for Basic Data Structure competency. Informatics Bachelor's Degree Program, Faculty of Engineering and Computer Science.",
-    "image": "/certificates/certificate3.png",
+    "image": "/certificates/kuliah/ck_dataStructureBasic.webp",
     "credentialUrl": "",
     "createdAt": "2025-07-04",
     "updatedAt": "2026-06-17"
@@ -38,7 +38,7 @@
     "title": "Basic Programmer",
     "issuer": "Universitas Teknokrat Indonesia",
     "description": "Certificate of Competence for Basic Programmer competency. Informatics Bachelor's Degree Program, Faculty of Engineering and Computer Science.",
-    "image": "/certificates/certificate4.png",
+    "image": "/certificates/kuliah/ck_programmerBasic.webp",
     "credentialUrl": "",
     "createdAt": "2025-07-04",
     "updatedAt": "2026-06-17"
@@ -49,7 +49,7 @@
     "title": "Introduction to Information Technology",
     "issuer": "Universitas Teknokrat Indonesia",
     "description": "Certificate of Completion for Introduction to Information Technology competency. Informatics Bachelor's Degree Program, Faculty of Engineering and Computer Science.",
-    "image": "/certificates/certificate5.png",
+    "image": "/certificates/kuliah/ck_technology.webp",
     "credentialUrl": "",
     "createdAt": "2025-02-03",
     "updatedAt": "2026-06-17"
@@ -60,7 +60,7 @@
     "title": "Computer Organization and Architecture",
     "issuer": "Universitas Teknokrat Indonesia",
     "description": "Certificate of Completion for Computer Organization and Architecture competency. Informatics Bachelor's Degree Program, Faculty of Engineering and Computer Science.",
-    "image": "/certificates/certificate6.png",
+    "image": "/certificates/kuliah/ck_orkom.webp",
     "credentialUrl": "",
     "createdAt": "2025-02-03",
     "updatedAt": "2026-06-17"
@@ -71,7 +71,7 @@
     "title": "Basic English",
     "issuer": "Universitas Teknokrat Indonesia",
     "description": "Certificate of Completion for Basic English competency. Informatics Bachelor's Degree Program, Faculty of Engineering and Computer Science.",
-    "image": "/certificates/certificate7.png",
+    "image": "/certificates/kuliah/ck_english.webp",
     "credentialUrl": "",
     "createdAt": "2025-02-03",
     "updatedAt": "2026-06-17"
@@ -82,7 +82,7 @@
     "title": "Junior Programmer",
     "issuer": "Universitas Teknokrat Indonesia",
     "description": "Certificate of Competence for Junior Programmer competency. Informatics Bachelor's Degree Program, Faculty of Engineering and Computer Science.",
-    "image": "/certificates/certificate8.png",
+    "image": "/certificates/kuliah/ck_programmerJunior.webp",
     "credentialUrl": "",
     "createdAt": "2025-02-03",
     "updatedAt": "2026-06-17"
@@ -93,7 +93,7 @@
     "title": "Learn AI Basics",
     "issuer": "Dicoding",
     "description": "Certificate of Completion from Dicoding Academy for the Learn AI Basics course. Credential ID: N9ZO25YV6PG5.",
-    "image": "/certificates/certificate9.png",
+    "image": "/certificates/dicoding/c_ai.pdf",
     "credentialUrl": "https://www.dicoding.com/certificates/N9ZO25YV6PG5",
     "createdAt": "2025-09-26",
     "updatedAt": "2026-06-17"
@@ -104,9 +104,108 @@
     "title": "Introduction to Financial Literacy",
     "issuer": "Dicoding",
     "description": "Certificate of Completion from Dicoding Academy for the Introduction to Financial Literacy course. Credential ID: RVZKGY30QXDS.",
-    "image": "/certificates/certificate10.png",
+    "image": "/certificates/dicoding/c_financial.pdf",
     "credentialUrl": "https://www.dicoding.com/certificates/RVZKGY30QXDS",
     "createdAt": "2025-11-06",
+    "updatedAt": "2026-06-17"
+  },
+  {
+    "id": "certificate-011",
+    "slug": "expo-committee",
+    "title": "Expo Committee",
+    "issuer": "Universitas Teknokrat Indonesia",
+    "description": "Certificate of Participation as a committee member for the campus Innovation Expo. Informatics Bachelor's Degree Program, Faculty of Engineering and Computer Science.",
+    "image": "/certificates/kuliah/ck_panitiaExpo.webp",
+    "credentialUrl": "",
+    "createdAt": "2026-06-17",
+    "updatedAt": "2026-06-17"
+  },
+  {
+    "id": "certificate-012",
+    "slug": "frontend-dasar",
+    "title": "Frontend Dasar",
+    "issuer": "Dicoding",
+    "description": "Certificate of Completion from Dicoding Academy for the Frontend Dasar course.",
+    "image": "/certificates/dicoding/c_frontendDasar.pdf",
+    "credentialUrl": "",
+    "createdAt": "2026-06-17",
+    "updatedAt": "2026-06-17"
+  },
+  {
+    "id": "certificate-013",
+    "slug": "frontend-fundamental",
+    "title": "Frontend Fundamental",
+    "issuer": "Dicoding",
+    "description": "Certificate of Completion from Dicoding Academy for the Frontend Fundamental course.",
+    "image": "/certificates/dicoding/c_frontendFundamental.pdf",
+    "credentialUrl": "",
+    "createdAt": "2026-06-17",
+    "updatedAt": "2026-06-17"
+  },
+  {
+    "id": "certificate-014",
+    "slug": "frontend-web",
+    "title": "Frontend Web",
+    "issuer": "Dicoding",
+    "description": "Certificate of Completion from Dicoding Academy for the Frontend Web course.",
+    "image": "/certificates/dicoding/c_frontendWeb.pdf",
+    "credentialUrl": "",
+    "createdAt": "2026-06-17",
+    "updatedAt": "2026-06-17"
+  },
+  {
+    "id": "certificate-015",
+    "slug": "javascript",
+    "title": "JavaScript",
+    "issuer": "Dicoding",
+    "description": "Certificate of Completion from Dicoding Academy for the JavaScript course.",
+    "image": "/certificates/dicoding/c_javascript.pdf",
+    "credentialUrl": "",
+    "createdAt": "2026-06-17",
+    "updatedAt": "2026-06-17"
+  },
+  {
+    "id": "certificate-016",
+    "slug": "machine-learning",
+    "title": "Machine Learning",
+    "issuer": "Dicoding",
+    "description": "Certificate of Completion from Dicoding Academy for the Machine Learning course.",
+    "image": "/certificates/dicoding/c_machineLearning.pdf",
+    "credentialUrl": "",
+    "createdAt": "2026-06-17",
+    "updatedAt": "2026-06-17"
+  },
+  {
+    "id": "certificate-017",
+    "slug": "python",
+    "title": "Python",
+    "issuer": "Dicoding",
+    "description": "Certificate of Completion from Dicoding Academy for the Python course.",
+    "image": "/certificates/dicoding/c_python.pdf",
+    "credentialUrl": "",
+    "createdAt": "2026-06-17",
+    "updatedAt": "2026-06-17"
+  },
+  {
+    "id": "certificate-018",
+    "slug": "web-react",
+    "title": "Web React",
+    "issuer": "Dicoding",
+    "description": "Certificate of Completion from Dicoding Academy for the Web React course.",
+    "image": "/certificates/dicoding/c_webReact.pdf",
+    "credentialUrl": "",
+    "createdAt": "2026-06-17",
+    "updatedAt": "2026-06-17"
+  },
+  {
+    "id": "certificate-019",
+    "slug": "event-certificate",
+    "title": "Event Certificate",
+    "issuer": "",
+    "description": "Certificate of Participation for event activities.",
+    "image": "/certificates/event/c_e1.pdf",
+    "credentialUrl": "",
+    "createdAt": "2026-06-17",
     "updatedAt": "2026-06-17"
   }
 ]
