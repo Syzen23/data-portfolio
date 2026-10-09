@@ -36,14 +36,17 @@ Frontend Updates Automatically
 
 # Content Types
 
-The system manages four content types:
+The system manages the following content types:
 
-```txt id="q4x6xw"
+```txt
 Projects
 Certificates
 Gallery
-Creations
+Experiences
+Activities
 ```
+
+Experiences and Activities are currently empty skeletons ready for future content.
 
 Each type follows its own workflow.
 
@@ -256,96 +259,125 @@ The gallery item becomes available through:
 
 ---
 
-# Managing Creations
+# Managing Experiences
 
 Location:
 
-```txt id="2dijdb"
-src/data/creations.json
+```txt
+src/data/experiences.json
 ```
 
 Assets:
 
-```txt id="rvg0a6"
-public/creations/
+```txt
+public/experience/
+```
+
+Note: Experiences data is currently empty. The skeleton below shows how content will be added.
+
+---
+
+## Adding an Experience
+
+Step 1
+
+Upload a logo into:
+
+```txt
+public/experience/icon/
+```
+
+Step 2
+
+Upload banner images into:
+
+```txt
+public/experience/banner/
+```
+
+Step 3
+
+Add an experience object into:
+
+```txt
+experiences.json
+```
+
+Required fields:
+
+- id
+- slug
+- title
+- year
+- type (organisasi | program | work)
+- logo
+- images
+- description
+
+Step 4
+
+Commit and deploy.
+
+The experience becomes available through:
+
+```txt
+/api/experiences
+/api/experiences/[slug]
 ```
 
 ---
 
-## TikTok Content
+# Managing Activities
+
+Location:
+
+```txt
+src/data/activities.json
+```
 
 Assets:
 
-```txt id="ijjvm8"
-public/creations/tiktok/
+```txt
+public/activity/
 ```
+
+Note: Activities data is currently empty. The skeleton below shows how content will be added.
 
 ---
 
-Example:
+## Adding an Activity
 
-```txt id="4zv2y3"
-content-001.png
-content-002.png
+Step 1
+
+Upload an image into:
+
+```txt
+public/activity/
 ```
 
----
+Step 2
 
-JSON Example:
+Add an activity object into:
 
-```json id="a9v0u9"
-{
-  "id": "creation-001",
-  "platform": "tiktok",
-  "title": "Building POS System",
-  "thumbnail": "/creations/tiktok/content-001.png",
-  "url": "https://tiktok.com/..."
-}
+```txt
+activities.json
 ```
 
----
+Required fields:
 
-## Instagram Content
-
-Assets:
-
-```txt id="3m87vh"
-public/creations/instagram/
-```
-
----
-
-Example:
-
-```txt id="mf8pmr"
-content-001.png
-content-002.png
-```
-
----
-
-JSON Example:
-
-```json id="jcy1m0"
-{
-  "id": "creation-002",
-  "platform": "instagram",
-  "title": "Developer Journey",
-  "thumbnail": "/creations/instagram/content-001.png",
-  "url": "https://instagram.com/..."
-}
-```
-
----
+- id
+- title
+- image
+- description
 
 Step 3
 
 Commit and deploy.
 
-The content automatically becomes available through:
+The activity becomes available through:
 
-```txt id="7hdkq0"
-/api/creations
+```txt
+/api/activities
 ```
 
 ---
@@ -394,7 +426,9 @@ feat(certificates): add dicoding backend certificate
 
 feat(gallery): add coding competition photo
 
-feat(creations): add new tiktok content
+feat(experiences): add new experience entry
+
+feat(activities): add new what-i-do entry
 ```
 
 ---
@@ -403,8 +437,8 @@ feat(creations): add new tiktok content
 
 All assets must:
 
-```txt id="w2k4fx"
-Use PNG format
+```txt
+Use optimized formats (webp preferred)
 
 Be optimized before upload
 

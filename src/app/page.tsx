@@ -25,21 +25,6 @@ export default function Home() {
       path: "/api/gallery",
       description: "Returns all gallery items",
     },
-    {
-      method: "GET",
-      path: "/api/creations",
-      description: "Returns all creations",
-    },
-    {
-      method: "GET",
-      path: "/api/creations?platform=tiktok",
-      description: "Returns TikTok creations only",
-    },
-    {
-      method: "GET",
-      path: "/api/creations?platform=instagram",
-      description: "Returns Instagram creations only",
-    },
   ];
 
   return (

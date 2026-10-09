@@ -236,19 +236,84 @@ Journey Timeline
 
 ---
 
-# Creations API
+# Experiences API
 
 Purpose:
 
-Provide social media content data.
+Provide organizational, program, and work history data.
 
 ---
 
-## GET /api/creations
+## GET /api/experiences
 
 Description:
 
-Returns all content.
+Returns all experiences.
+
+Response:
+
+```json
+{
+  "success": true,
+  "data": []
+}
+```
+
+Behavior:
+
+- Sort by year descending (newest first)
+
+Frontend Usage:
+
+```txt
+Experience Section
+Experience Timeline
+```
+
+---
+
+## GET /api/experiences/[slug]
+
+Description:
+
+Returns a single experience.
+
+Example:
+
+```txt
+/api/experiences/protek-kadiv-web
+```
+
+Response:
+
+```json
+{
+  "success": true,
+  "data": {}
+}
+```
+
+Frontend Usage:
+
+```txt
+Experience Detail Page
+```
+
+---
+
+# Activities API
+
+Purpose:
+
+Provide the "What I Do" showcase data.
+
+---
+
+## GET /api/activities
+
+Description:
+
+Returns all activities.
 
 Response:
 
@@ -262,53 +327,7 @@ Response:
 Frontend Usage:
 
 ```txt
-Creations Section
-```
-
----
-
-## GET /api/creations?platform=tiktok
-
-Description:
-
-Returns TikTok content only.
-
-Response:
-
-```json
-{
-  "success": true,
-  "data": []
-}
-```
-
-Frontend Usage:
-
-```txt
-TikTok Tab
-```
-
----
-
-## GET /api/creations?platform=instagram
-
-Description:
-
-Returns Instagram content only.
-
-Response:
-
-```json
-{
-  "success": true,
-  "data": []
-}
-```
-
-Frontend Usage:
-
-```txt
-Instagram Tab
+What I Do Marquee
 ```
 
 ---
@@ -350,10 +369,10 @@ newest first
 
 ---
 
-Creations:
+Experiences:
 
 ```txt
-newest first
+year DESC
 ```
 
 ---
@@ -460,9 +479,10 @@ GET /api/certificates/[slug]
 
 GET /api/gallery
 
-GET /api/creations
-GET /api/creations?platform=tiktok
-GET /api/creations?platform=instagram
+GET /api/experiences
+GET /api/experiences/[slug]
+
+GET /api/activities
 ```
 
 ---

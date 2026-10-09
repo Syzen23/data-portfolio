@@ -216,69 +216,106 @@ Structure:
 
 ---
 
-# Creation Schema
+# Experience Schema
 
 Purpose:
 
-Store personal branding content.
+Store organizational, program, and work history.
 
 File:
 
 ```txt
-src/data/creations.json
+src/data/experiences.json
 ```
 
 Structure:
 
 ```json
 {
-  "id": "creation-001",
-
-  "platform": "tiktok",
-
-  "title": "Building a POS System",
-
-  "thumbnail": "/creations/tiktok/content-001.png",
-
-  "url": "https://tiktok.com/example",
-
-  "createdAt": "2026-06-17",
-  "updatedAt": "2026-06-17"
+  "id": "exp-001",
+  "slug": "protek-kadiv-web",
+  "title": "Protek - Head of Web Division",
+  "year": 2026,
+  "type": "organisasi",
+  "logo": "/experience/icon/protek.webp",
+  "images": [
+    "/experience/banner/organization1.webp",
+    "/experience/banner/organization2.webp"
+  ],
+  "description": "Mentored members in programming and encouraged them to join tech programs."
 }
 ```
 
 ---
 
-# Creation Field Explanation
+# Experience Field Explanation
 
-| Field     | Purpose           |
-| --------- | ----------------- |
-| id        | Unique identifier |
-| platform  | Social platform   |
-| title     | Content title     |
-| thumbnail | Content thumbnail |
-| url       | Redirect URL      |
-| createdAt | Creation date     |
-| updatedAt | Last update       |
+| Field       | Purpose                    |
+| ----------- | -------------------------- |
+| id          | Unique identifier          |
+| slug        | Detail page routing        |
+| title       | Experience title           |
+| year        | Year of the experience     |
+| type        | Experience category        |
+| logo        | Experience logo/icon       |
+| images      | Banner images              |
+| description | Experience description     |
 
 ---
 
-# Platform Values
+# Experience Type Values
 
 Allowed values:
 
 ```txt
-tiktok
-instagram
+organisasi
+program
+work
 ```
 
-Future:
+---
+
+# Activity Schema
+
+Purpose:
+
+Store the "What I Do" showcase.
+
+File:
 
 ```txt
-youtube
-linkedin
-twitter
+src/data/activities.json
 ```
+
+Structure:
+
+```json
+{
+  "id": "act-001",
+  "title": "Personal Website",
+  "image": "/activity/coding1.webp",
+  "description": "Built a personal portfolio system"
+}
+```
+
+---
+
+# Activity Field Explanation
+
+| Field       | Purpose            |
+| ----------- | ------------------ |
+| id          | Unique identifier  |
+| title       | Activity title     |
+| image       | Activity image     |
+| description | Activity summary   |
+
+---
+
+# Skeleton Note
+
+Experiences and Activities are currently empty arrays (`[]`).
+
+The schema above defines the prepared skeleton for future content.
 
 ---
 
@@ -328,12 +365,12 @@ issueDate
 expiryDate
 ```
 
-Creations:
+Experiences:
 
 ```txt
-views
-likes
-comments
+startDate
+endDate
+location
 ```
 
 These fields are not required for V1.

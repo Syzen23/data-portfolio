@@ -120,7 +120,8 @@ Create:
 public/projects
 public/certificates
 public/gallery
-public/creations
+public/experience
+public/activity
 ```
 
 ---
@@ -128,10 +129,11 @@ public/creations
 Create sample structure:
 
 ```txt id="0bjlwm"
-projects/pos-system
+projects/syzenquiz-ai
 certificates/sample-certificate
-creations/tiktok
-creations/instagram
+experience/icon
+experience/banner
+activity
 ```
 
 ---
@@ -166,7 +168,8 @@ Create:
 projects.json
 certificates.json
 gallery.json
-creations.json
+experiences.json
+activities.json
 ```
 
 ---
@@ -209,7 +212,8 @@ Create:
 project.ts
 certificate.ts
 gallery.ts
-creation.ts
+experience.ts
+activity.ts
 ```
 
 ---
@@ -390,11 +394,11 @@ Gallery API completed
 
 ---
 
-# Phase 9 — Creations API
+# Phase 9 — Experiences & Activities API
 
 ## Goal
 
-Expose social content data.
+Expose experience and activity data (skeleton).
 
 ---
 
@@ -402,36 +406,38 @@ Expose social content data.
 
 Create:
 
-```txt id="7uy8yb"
-/api/creations
+```txt
+/api/experiences
+
+/api/experiences/[slug]
+
+/api/activities
 ```
 
 ---
 
-Support:
+Features:
 
-```txt id="j77q0k"
-All Content
+```txt
+List experiences (sorted by year DESC)
 
-TikTok Filter
+Find experience by slug
 
-Instagram Filter
+List activities
 ```
 
 ---
 
-Query Example:
+Note:
 
-```txt id="35yjv4"
-/api/creations?platform=tiktok
-```
+Experiences and Activities data are currently empty arrays. Endpoints are ready to serve content as soon as the data is added.
 
 ---
 
 ## Deliverables
 
-```txt id="1jruwi"
-Creations API completed
+```txt
+Experiences & Activities API ready
 ```
 
 ---
@@ -459,7 +465,11 @@ Test:
 
 /api/gallery
 
-/api/creations
+/api/experiences
+
+/api/experiences/[slug]
+
+/api/activities
 ```
 
 ---
@@ -543,7 +553,11 @@ Use:
 
 /api/gallery
 
-/api/creations
+/api/experiences
+
+/api/experiences/[slug]
+
+/api/activities
 ```
 
 ---
@@ -557,7 +571,9 @@ Certificates render correctly
 
 Gallery render correctly
 
-Creations render correctly
+Experiences render correctly
+
+Activities render correctly
 ```
 
 ---

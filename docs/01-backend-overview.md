@@ -119,12 +119,15 @@ JSON Data + Assets
 
 # Content Scope
 
-The backend manages four primary content types.
+The backend manages the following primary content types.
 
 1. Projects
 2. Certificates
 3. Gallery
-4. Creations
+4. Experiences
+5. Activities
+
+Experiences and Activities currently have no content yet (empty), but their structure and endpoints are already prepared.
 
 ---
 
@@ -198,30 +201,38 @@ No categories are required for V1.
 
 ---
 
-# Creations
+# Experiences
 
 Purpose:
-Showcase personal branding content.
+Store organizational, program, and work history.
 
-Platforms:
+Each experience can contain:
 
-- TikTok
-- Instagram
-
-Content structure:
-
-- Thumbnail
+- Logo
+- Banner Images
 - Title
-- Platform
-- URL
+- Description
 
-Behavior:
+Each experience has its own detail page.
 
-Users click content cards and are redirected to the original social media post.
+Note: Experiences data is currently empty. The structure is prepared as a skeleton for future content.
 
-The backend does not synchronize with social media APIs.
+---
 
-All content is managed manually.
+# Activities
+
+Purpose:
+Store the "What I Do" showcase.
+
+Each activity contains:
+
+- Image
+- Title
+- Description
+
+Activities are displayed as a marquee showcase on the frontend.
+
+Note: Activities data is currently empty. The structure is prepared as a skeleton for future content.
 
 ---
 
@@ -235,7 +246,8 @@ public/
 ├── projects/
 ├── certificates/
 ├── gallery/
-└── creations/
+├── experience/
+└── activity/
 
 Assets should be considered the single source of truth for portfolio content.
 
@@ -257,7 +269,10 @@ Examples:
 
 /api/gallery
 
-/api/creations
+/api/experiences
+/api/experiences/[slug]
+
+/api/activities
 
 The frontend should never access JSON files directly.
 

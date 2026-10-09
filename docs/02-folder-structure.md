@@ -37,7 +37,8 @@ public/
 ├── projects/
 ├── certificates/
 ├── gallery/
-└── creations/
+├── experience/
+└── activity/
 ```
 
 All images should be accessible through public URLs.
@@ -113,24 +114,45 @@ Purpose:
 
 ---
 
-# Creations Asset Structure
+# Experience Asset Structure
+
+Each experience uses shared icon and banner folders.
 
 ```txt
-public/creations/
+public/experience/
 
-├── tiktok/
-│   ├── content-001.png
-│   ├── content-002.png
+├── icon/
+│   ├── univ.webp
+│   ├── protek.webp
+│   └── dbs.webp
 │
-├── instagram/
-│   ├── content-001.png
-│   ├── content-002.png
+├── banner/
+│   ├── expo1.webp
+│   ├── organization1.webp
+│   └── dbs.webp
 ```
 
 Purpose:
 
-- Separate social media platforms
-- Easier content management
+- Consistent experience branding
+- Supports experience detail pages
+
+---
+
+# Activity Asset Structure
+
+```txt
+public/activity/
+
+├── coding1.webp
+├── coding2.webp
+└── design1.webp
+```
+
+Purpose:
+
+- Simple "What I Do" showcase
+- Lightweight structure
 
 ---
 
@@ -177,7 +199,12 @@ src/app/api/
 ├── gallery/
 │   └── route.ts
 │
-├── creations/
+├── experiences/
+│   ├── route.ts
+│   └── [slug]/
+│       └── route.ts
+│
+├── activities/
 │   └── route.ts
 ```
 
@@ -197,12 +224,15 @@ src/data/
 ├── projects.json
 ├── certificates.json
 ├── gallery.json
-└── creations.json
+├── experiences.json
+└── activities.json
 ```
 
 All API routes should retrieve data from this directory.
 
 JSON files are the source of truth for content.
+
+Experiences and Activities are currently empty arrays, kept as skeletons.
 
 ---
 
@@ -214,7 +244,8 @@ src/types/
 ├── project.ts
 ├── certificate.ts
 ├── gallery.ts
-└── creation.ts
+├── experience.ts
+└── activity.ts
 ```
 
 Purpose:
@@ -292,13 +323,26 @@ Certificate image:
 cover.png
 ```
 
-Creation thumbnails:
+Experience icons:
 
 ```txt
-content-001.png
-content-002.png
+univ.webp
+protek.webp
 ```
 
+Experience banners:
+
+```txt
+expo1.webp
+organization1.webp
+```
+
+Activity images:
+
+```txt
+coding1.webp
+coding2.webp
+```
 ---
 
 # API Growth Strategy

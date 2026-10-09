@@ -144,12 +144,15 @@ Database:
 
 # Content Scope
 
-The backend manages four content domains.
+The backend manages the following content domains.
 
 1. Projects
 2. Certificates
 3. Gallery
-4. Creations
+4. Experiences
+5. Activities
+
+Experiences and Activities currently have no content yet (empty). Their structure and API endpoints are already prepared for future content.
 
 No additional content types should be introduced unless approved.
 
@@ -224,32 +227,38 @@ Each item contains:
 
 ---
 
-# Creations
+# Experiences
 
-Creations represent personal branding content.
+Experiences represent organizational, program, and work history.
 
-Supported Platforms:
+Each experience contains:
 
-- TikTok
-- Instagram
-
-Each content item contains:
-
-- Thumbnail
+- Logo
+- Banner Images
 - Title
-- URL
+- Description
 
-When clicked:
+Routing:
 
-User
-↓
-Redirect
-↓
-Original Social Media Content
+/experiences/[slug]
 
-No API synchronization is required.
+Note: Experiences data is currently empty. The structure is prepared as a skeleton for future content.
 
-Content is managed manually.
+---
+
+# Activities
+
+Activities represent the "What I Do" showcase.
+
+Each activity contains:
+
+- Image
+- Title
+- Description
+
+Activities are used for the marquee section on the frontend.
+
+Note: Activities data is currently empty. The structure is prepared as a skeleton for future content.
 
 ---
 
@@ -263,7 +272,8 @@ public/
 ├── projects/
 ├── certificates/
 ├── gallery/
-└── creations/
+├── experience/
+└── activity/
 
 The backend owns all assets.
 
@@ -287,7 +297,10 @@ Examples:
 
 /api/gallery
 
-/api/creations
+/api/experiences
+/api/experiences/[slug]
+
+/api/activities
 
 Consistency is more important than complexity.
 
