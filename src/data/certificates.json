@@ -123,9 +123,9 @@
   {
     "id": "certificate-012",
     "slug": "frontend-dasar",
-    "title": "Frontend Dasar",
+    "title": "Frontend Basics",
     "issuer": "Dicoding",
-    "description": "Certificate of Completion from Dicoding Academy for the Frontend Dasar course.",
+    "description": "Certificate of Completion from Dicoding Academy for the Frontend Basics course.",
     "image": "/certificates/dicoding/c_frontendDasar.pdf",
     "credentialUrl": "",
     "createdAt": "2026-06-17",
@@ -167,9 +167,9 @@
   {
     "id": "certificate-016",
     "slug": "machine-learning",
-    "title": "Machine Learning Dasar",
+    "title": "Machine Learning Basics",
     "issuer": "Dicoding",
-    "description": "Certificate of Completion from Dicoding Academy for the Machine Learning Dasar course.",
+    "description": "Certificate of Completion from Dicoding Academy for the Machine Learning Basics course.",
     "image": "/certificates/dicoding/c_machineLearning.pdf",
     "credentialUrl": "",
     "createdAt": "2026-06-17",

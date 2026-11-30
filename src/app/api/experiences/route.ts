@@ -7,15 +7,15 @@ import type { Experience } from "@/types";
  * @swagger
  * /api/experiences:
  *   get:
- *     summary: Mendapatkan daftar semua pengalaman
- *     description: Mengembalikan daftar pengalaman portofolio (seperti program beasiswa atau organisasi), diurutkan berdasarkan tahun terbaru.
+ *     summary: Get all experiences
+ *     description: Returns all portfolio experiences, such as scholarship programs or organizations, sorted by the newest year.
  *     tags:
  *       - Experiences
  *     responses:
  *       200:
- *         description: Berhasil mendapatkan daftar pengalaman
+ *         description: Experiences retrieved successfully
  *       500:
- *         description: Terjadi kesalahan pada server
+ *         description: A server error occurred
  */
 export async function GET() {
   try {

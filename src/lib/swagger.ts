@@ -1,21 +1,21 @@
 import { createSwaggerSpec } from 'next-swagger-doc';
 
 /**
- * Fungsi ini digunakan untuk mengatur konfigurasi dasar dari dokumentasi Swagger kita.
- * Konfigurasi ini mendefinisikan nama API, versi, dan folder mana saja yang berisi komentar JSDoc
- * yang harus dibaca oleh Swagger (dalam hal ini, folder `src/app/api`).
+ * This function configures the basic Swagger documentation settings.
+ * It defines the API name, version, and folders containing the JSDoc comments
+ * that Swagger should read (in this case, the `src/app/api` folder).
  */
 export const getApiDocs = async () => {
   const spec = createSwaggerSpec({
     apiFolder: 'src/app/api', // Folder di mana kita menaruh API kita (Next.js App Router)
     definition: {
-      openapi: '3.0.0', // Versi OpenAPI (standar dari Swagger)
+      openapi: '3.0.0', // OpenAPI version (Swagger standard)
       info: {
         title: 'Data Portfolio API', // Judul dokumentasi API
         version: '1.0.0', // Versi API kita
-        description: 'Dokumentasi API untuk project Headless Data Portfolio. Digunakan untuk menyuplai data ke frontend.',
+        description: 'API documentation for the Headless Data Portfolio project. Used to provide data to the frontend.',
       },
-      // components bisa digunakan untuk mendefinisikan schema atau format keamanan (misal JWT, tapi kita belum pakai)
+      // Components can define schemas or security formats (such as JWT, which is not used yet).
       components: {},
       security: [],
     },

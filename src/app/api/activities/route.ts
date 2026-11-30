@@ -7,15 +7,15 @@ import type { Activity } from "@/types";
  * @swagger
  * /api/activities:
  *   get:
- *     summary: Mendapatkan daftar semua aktivitas (What I Do)
- *     description: Mengembalikan daftar semua aktivitas untuk ditampilkan pada komponen Marquee.
+ *     summary: Get all activities (What I Do)
+ *     description: Returns all activities to be displayed in the Marquee component.
  *     tags:
  *       - Activities
  *     responses:
  *       200:
- *         description: Berhasil mendapatkan daftar aktivitas
+ *         description: Activities retrieved successfully
  *       500:
- *         description: Terjadi kesalahan pada server
+ *         description: A server error occurred
  */
 export async function GET() {
   try {

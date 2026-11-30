@@ -8,8 +8,8 @@ import type { Certificate } from "@/types";
  * @swagger
  * /api/certificates/{slug}:
  *   get:
- *     summary: Mendapatkan detail sertifikat spesifik
- *     description: Mengembalikan data detail dari satu sertifikat berdasarkan slug-nya.
+ *     summary: Get certificate details
+ *     description: Returns detailed data for one certificate by its slug.
  *     tags:
  *       - Certificates
  *     parameters:
@@ -18,14 +18,14 @@ import type { Certificate } from "@/types";
  *         required: true
  *         schema:
  *           type: string
- *         description: Slug unik dari sertifikat (contoh aws-cloud-practitioner)
+ *         description: Unique certificate slug (for example, aws-cloud-practitioner)
  *     responses:
  *       200:
- *         description: Berhasil mendapatkan detail sertifikat
+ *         description: Certificate details retrieved successfully
  *       404:
- *         description: Sertifikat tidak ditemukan
+ *         description: Certificate not found
  *       500:
- *         description: Terjadi kesalahan pada server
+ *         description: A server error occurred
  */
 export async function GET(
   _request: NextRequest,

@@ -7,15 +7,15 @@ import type { Project } from "@/types";
  * @swagger
  * /api/projects:
  *   get:
- *     summary: Mendapatkan daftar semua proyek
- *     description: Mengembalikan daftar semua proyek portofolio, diurutkan berdasarkan prioritas (featured project tampil pertama).
+ *     summary: Get all projects
+ *     description: Returns all portfolio projects, sorted by priority (featured projects appear first).
  *     tags:
  *       - Projects
  *     responses:
  *       200:
- *         description: Berhasil mendapatkan daftar proyek
+ *         description: Projects retrieved successfully
  *       500:
- *         description: Terjadi kesalahan pada server
+ *         description: A server error occurred
  */
 export async function GET() {
   try {

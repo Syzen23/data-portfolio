@@ -8,8 +8,8 @@ import type { Project } from "@/types";
  * @swagger
  * /api/projects/{slug}:
  *   get:
- *     summary: Mendapatkan detail proyek spesifik
- *     description: Mengembalikan data detail dari satu proyek berdasarkan slug-nya. Termasuk daftar screenshot dan link eksternal.
+ *     summary: Get project details
+ *     description: Returns detailed data for one project by its slug, including screenshots and external links.
  *     tags:
  *       - Projects
  *     parameters:
@@ -18,14 +18,14 @@ import type { Project } from "@/types";
  *         required: true
  *         schema:
  *           type: string
- *         description: Slug unik dari proyek (contoh v1-pos-system)
+ *         description: Unique project slug (for example, v1-pos-system)
  *     responses:
  *       200:
- *         description: Berhasil mendapatkan detail proyek
+ *         description: Project details retrieved successfully
  *       404:
- *         description: Proyek tidak ditemukan
+ *         description: Project not found
  *       500:
- *         description: Terjadi kesalahan pada server
+ *         description: A server error occurred
  */
 export async function GET(
   _request: NextRequest,

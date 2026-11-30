@@ -8,8 +8,8 @@ import type { Experience } from "@/types";
  * @swagger
  * /api/experiences/{slug}:
  *   get:
- *     summary: Mendapatkan detail pengalaman spesifik
- *     description: Mengembalikan data detail dari satu pengalaman berdasarkan slug-nya.
+ *     summary: Get experience details
+ *     description: Returns detailed data for one experience by its slug.
  *     tags:
  *       - Experiences
  *     parameters:
@@ -18,14 +18,14 @@ import type { Experience } from "@/types";
  *         required: true
  *         schema:
  *           type: string
- *         description: Slug unik dari pengalaman (contoh protek-sebagai-member)
+ *         description: Unique experience slug (for example, protek-as-a-member)
  *     responses:
  *       200:
- *         description: Berhasil mendapatkan detail pengalaman
+ *         description: Experience details retrieved successfully
  *       404:
- *         description: Pengalaman tidak ditemukan
+ *         description: Experience not found
  *       500:
- *         description: Terjadi kesalahan pada server
+ *         description: A server error occurred
  */
 export async function GET(
   _request: NextRequest,

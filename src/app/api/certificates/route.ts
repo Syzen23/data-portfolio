@@ -7,15 +7,15 @@ import type { Certificate } from "@/types";
  * @swagger
  * /api/certificates:
  *   get:
- *     summary: Mendapatkan daftar semua sertifikat
- *     description: Mengembalikan daftar semua sertifikat portofolio, diurutkan berdasarkan tanggal pembuatan terbaru (newest first).
+ *     summary: Get all certificates
+ *     description: Returns all portfolio certificates, sorted by creation date with the newest first.
  *     tags:
  *       - Certificates
  *     responses:
  *       200:
- *         description: Berhasil mendapatkan daftar sertifikat
+ *         description: Certificates retrieved successfully
  *       500:
- *         description: Terjadi kesalahan pada server
+ *         description: A server error occurred
  */
 export async function GET() {
   try {

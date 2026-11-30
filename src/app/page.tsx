@@ -3,7 +3,7 @@ export default function Home() {
     {
       method: "GET",
       path: "/api/projects",
-      description: "Returns all projects sorted by priority",
+        description: "Returns all projects sorted by priority",
     },
     {
       method: "GET",
